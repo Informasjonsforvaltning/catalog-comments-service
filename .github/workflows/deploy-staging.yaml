@@ -18,7 +18,7 @@ jobs:
     if: ${{ github.actor == 'dependabot[bot]' && github.event_name == 'pull_request' }}
     uses: Informasjonsforvaltning/workflows/.github/workflows/build.yaml@main
     with:
-      java_version: '21'
+      java_version: '25'
 
   build-catalog-comments-service:
     name: Build when pull request is created
@@ -26,7 +26,7 @@ jobs:
     uses: Informasjonsforvaltning/workflows/.github/workflows/build-push.yaml@main
     with:
       app_name: catalog-comments-service
-      java_version: '21'
+      java_version: '25'
       coverage_file_path: ./target/site/jacoco/jacoco.xml
       environment: staging
     secrets:

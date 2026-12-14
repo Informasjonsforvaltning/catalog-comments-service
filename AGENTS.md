@@ -68,7 +68,7 @@ Environment variables: `MONGODB_HOST`, `MONGODB_USER`, `MONGODB_PASSWORD`, `OIDC
 
 ## Tech Stack
 
-- Java 21, Kotlin 2.2, Spring Boot 4.0
+- Java 25, Kotlin 2.4, Spring Boot 4.2
 - MongoDB with Spring Data
 - OAuth2 Resource Server with Nimbus JOSE+JWT
 - JUnit 5, Mockito-Kotlin, WireMock, TestContainers
